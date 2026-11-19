@@ -2,7 +2,7 @@
 # Hi there 👋 I'm Adithyaa
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineer;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Research+Student;Open+Source+Contributor;Always+Learning+🚀" alt="Typing SVG" />
+  <!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Computer+Science+Engineer;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Research+Student;Open+Source+Contributor;Always+Learning+🚀" alt="Typing SVG" /> -->
 </p>
 
 ---
@@ -164,13 +164,13 @@ Healthcare management platform developed using Django for efficient patient and 
 * Networking
 * Data Structures & Algorithms
 
----
+--- 
+ 
+# 📬 Connect With Me
 
-# 📫 Connect With Me
-
-* 💼 LinkedIn
-* 📧 Email
-* 🌐 Portfolio (Coming Soon)
+* 💼 [LinkedIn](https://www.linkedin.com/in/adithyaa-s-kumar-28437b2a7/)
+* 📧 [Email](mailto:adithyaaskumar06@gmail.com)
+* 🌐 [Portfolio](https://adithyaaskumar.netlify.app/)
 
 ---
 
